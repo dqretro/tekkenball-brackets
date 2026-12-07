@@ -86121,10 +86121,6 @@
                                 {
                                   "type": "TWITTER",
                                   "externalUsername": "SonicTheBoi"
-                                },
-                                {
-                                  "type": "DISCORD",
-                                  "externalUsername": "sonik_tk"
                                 }
                               ]
                             }
@@ -96766,7 +96762,7 @@
                               "location": {
                                 "city": null,
                                 "state": null,
-                                "country": "Greece"
+                                "country": "Fiji"
                               },
                               "authorizations": [
                                 {
