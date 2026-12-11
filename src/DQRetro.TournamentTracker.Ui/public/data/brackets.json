@@ -33280,7 +33280,7 @@
                     "bracketType": "DOUBLE_ELIMINATION",
                     "groupCount": 1,
                     "numSeeds": 24,
-                    "phaseOrder": 3,
+                    "phaseOrder": 2,
                     "phaseGroups": {
                       "pageInfo": {
                         "total": 1,
@@ -33303,7 +33303,7 @@
                     "bracketType": "DOUBLE_ELIMINATION",
                     "groupCount": 1,
                     "numSeeds": 8,
-                    "phaseOrder": 2,
+                    "phaseOrder": 3,
                     "phaseGroups": {
                       "pageInfo": {
                         "total": 1,
