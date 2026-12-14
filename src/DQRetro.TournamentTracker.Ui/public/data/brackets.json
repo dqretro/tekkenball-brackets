@@ -96762,14 +96762,9 @@
                               "location": {
                                 "city": null,
                                 "state": null,
-                                "country": "Fiji"
+                                "country": null
                               },
-                              "authorizations": [
-                                {
-                                  "type": "DISCORD",
-                                  "externalUsername": "bkus"
-                                }
-                              ]
+                              "authorizations": null
                             }
                           }
                         ],
