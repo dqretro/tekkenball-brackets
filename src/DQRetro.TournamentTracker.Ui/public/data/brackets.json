@@ -1791,7 +1791,12 @@
                                 "state": null,
                                 "country": "United Kingdom"
                               },
-                              "authorizations": null
+                              "authorizations": [
+                                {
+                                  "type": "DISCORD",
+                                  "externalUsername": "andyishere"
+                                }
+                              ]
                             }
                           }
                         ],
@@ -13361,7 +13366,12 @@
                                 "state": null,
                                 "country": "United Kingdom"
                               },
-                              "authorizations": null
+                              "authorizations": [
+                                {
+                                  "type": "DISCORD",
+                                  "externalUsername": "andyishere"
+                                }
+                              ]
                             }
                           }
                         ],
@@ -30132,7 +30142,7 @@
                                   "type": "banner"
                                 },
                                 {
-                                  "url": "https://images.start.gg/images/user/502755/image-617744de936e793af1bbd6ed451d0520.jpg",
+                                  "url": "https://images.start.gg/images/user/502755/image-6886b1db47639a8d2f7c4a92c1a270fc.jpg",
                                   "type": "profile"
                                 }
                               ],
@@ -45953,7 +45963,7 @@
                               "id": 562839,
                               "images": [
                                 {
-                                  "url": "https://images.start.gg/images/user/562839/image-722156766a3804c1033f2057bfd0c93d.png?ehk=etPSJd3OvIyrxd8VO62ZZcQVnuKjEQ6l46HroHcGJa0%3D\u0026ehkOptimized=LgZ6emCcsX2Svhb6A5sDWAOxPZ88NFupfiJSKXCoU0w%3D",
+                                  "url": "https://images.start.gg/images/user/562839/image-8b18b1cfcad8e28934bed3782cfae8e2.jpg",
                                   "type": "profile"
                                 }
                               ],
@@ -46928,8 +46938,8 @@
                               ],
                               "location": {
                                 "city": "London",
-                                "state": null,
-                                "country": "United Kingdom"
+                                "state": "NY",
+                                "country": "United States"
                               },
                               "authorizations": [
                                 {
@@ -70760,7 +70770,7 @@
                                   "type": "banner"
                                 },
                                 {
-                                  "url": "https://images.start.gg/images/user/502755/image-617744de936e793af1bbd6ed451d0520.jpg",
+                                  "url": "https://images.start.gg/images/user/502755/image-6886b1db47639a8d2f7c4a92c1a270fc.jpg",
                                   "type": "profile"
                                 }
                               ],
@@ -96759,11 +96769,7 @@
                             "user": {
                               "id": 2655563,
                               "images": [],
-                              "location": {
-                                "city": null,
-                                "state": null,
-                                "country": null
-                              },
+                              "location": null,
                               "authorizations": null
                             }
                           }
